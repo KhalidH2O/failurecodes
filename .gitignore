@@ -1,0 +1,14 @@
+.env
+/files
+/venv
+/tests
+/logs
+/dist
+/build
+FailureCodesLoader.exe
+FailureCodesLoader.spec
+/instantclient_19_33
+*.spec
+/META-INF
+oracle_test.py
+/__pycache__
